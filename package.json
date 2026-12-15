@@ -24,8 +24,8 @@
   "license": "ISC",
   "dependencies": {
     "gulp-rename": "^1.4.0",
-    "yeoman-generator": "^2.0.5",
-    "yo": "^2.0.5",
+    "yeoman-generator": "^10.6.0",
+    "yo": "^8.1.0",
     "yosay": "^2.0.2"
   }
 }
